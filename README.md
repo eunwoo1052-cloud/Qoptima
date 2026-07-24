@@ -1,0 +1,2 @@
+# Qoptima
+For the contest
